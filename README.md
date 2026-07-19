@@ -11,7 +11,7 @@
 <p align="center">
   <img alt="Paper" src="https://img.shields.io/badge/Paper-1.21--1.21.11-2C2F33?style=flat-square">
   <img alt="Java" src="https://img.shields.io/badge/Java-21-E76F00?style=flat-square">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-16A36A?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.616A36A?style=flat-square">
   <img alt="Languages" src="https://img.shields.io/badge/languages-TR%20%7C%20EN-F4B942?style=flat-square">
 </p>
 
