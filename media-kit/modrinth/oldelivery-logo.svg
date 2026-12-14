@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">OlDelivery logo</title>
+  <desc id="desc">A simple parcel box inside a clock face.</desc>
+  <rect width="512" height="512" rx="104" fill="#0B1324"/>
+  <circle cx="256" cy="246" r="154" fill="none" stroke="#F4B942" stroke-width="28"/>
+  <path d="M256 116v34M386 246h-34M126 246h34" fill="none" stroke="#F4B942" stroke-width="22" stroke-linecap="round"/>
+  <path d="M256 174v78l58 34" fill="none" stroke="#F4B942" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M166 266l90-48 90 48v108l-90 48-90-48z" fill="#E9D7A4" stroke="#0B1324" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M166 266l90 52 90-52M256 318v104" fill="none" stroke="#0B1324" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M230 232l90 52v44l-34-19v-21l-90-52z" fill="#16A36A"/>
+</svg>

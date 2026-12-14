@@ -1,0 +1,159 @@
+gui-version: 3
+global:
+  background: BLACK_STAINED_GLASS_PANE
+  toolbar: GRAY_STAINED_GLASS_PANE
+menus:
+  delivery-list:
+    title: ""
+    size: 54
+    icons:
+      delivery: CHEST
+  town-delivery-list:
+    title: ""
+    size: 54
+    icons:
+      delivery: CHEST
+  delivery-details:
+    title: ""
+    size: 54
+    slots:
+      previous: 45
+      back: 49
+      next: 53
+    icons:
+      previous: ARROW
+      back: OAK_DOOR
+      next: SPECTRAL_ARROW
+  admin-dashboard:
+    title: ""
+    size: 36
+    slots:
+      create: 10
+      manage: 12
+      settings: 14
+      npc: 16
+      categories: 19
+      calendar: 21
+      templates: 23
+      audit: 25
+    icons:
+      create: WRITABLE_BOOK
+      manage: CHEST
+      settings: COMPARATOR
+      npc: VILLAGER_SPAWN_EGG
+      categories: BOOKSHELF
+      calendar: CLOCK
+      templates: KNOWLEDGE_BOOK
+      audit: LECTERN
+  categories:
+    title: ""
+    size: 54
+    slots:
+      create: 46
+      calendar: 48
+      back: 49
+      previous: 45
+      next: 53
+    icons:
+      category: BOOKSHELF
+      create: LIME_CONCRETE
+      calendar: CLOCK
+  category-editor:
+    title: ""
+    size: 54
+    slots:
+      enabled: 10
+      add-delivery: 12
+      schedule-mode: 14
+      times: 16
+      weekdays: 19
+      repeat-protection: 22
+      month-days: 25
+      start-now: 47
+      back: 49
+    icons:
+      enabled: LIME_DYE
+      disabled: GRAY_DYE
+      add-delivery: CHEST
+      schedule-mode: COMPARATOR
+      times: CLOCK
+      weekdays: SUNFLOWER
+      repeat-protection: SHIELD
+      month-days: WRITABLE_BOOK
+      start-now: EMERALD_BLOCK
+      entry: PAPER
+  category-delivery-picker:
+    title: ""
+    size: 54
+    slots:
+      previous: 45
+      back: 49
+      next: 53
+    icons:
+      delivery: CHEST
+      previous: ARROW
+      back: OAK_DOOR
+      next: SPECTRAL_ARROW
+  monthly-calendar:
+    title: ""
+    size: 54
+    day-start-slot: 9
+    default-time: "18:00"
+    slots:
+      previous: 45
+      today: 47
+      back: 49
+      copy: 51
+      next: 53
+    icons:
+      empty-day: PAPER
+      delivery-day: CHEST
+      category-day: BOOKSHELF
+      previous: ARROW
+      today: CLOCK
+      copy: MAP
+      next: SPECTRAL_ARROW
+  calendar-picker:
+    title: ""
+    size: 54
+    slots:
+      previous: 45
+      back: 49
+      next: 53
+    icons:
+      category: BOOKSHELF
+      delivery: CHEST
+      previous: ARROW
+      back: OAK_DOOR
+      next: SPECTRAL_ARROW
+  npc-menu:
+    title: ""
+    size: 45
+    slots:
+      name: 10
+      profession: 11
+      show-name: 12
+      adult: 13
+      silent: 14
+      collidable: 15
+      glowing: 16
+      gravity: 19
+      look-at-players: 20
+      look-radius: 22
+      place: 24
+      remove: 25
+      back: 40
+    icons:
+      name: NAME_TAG
+      profession: VILLAGER_SPAWN_EGG
+      show-name: NAME_TAG
+      adult: MILK_BUCKET
+      silent: PHANTOM_MEMBRANE
+      collidable: SLIME_BLOCK
+      glowing: GLOWSTONE_DUST
+      gravity: ANVIL
+      look-at-players: ENDER_EYE
+      look-radius: CLOCK
+      place: LIME_CONCRETE
+      remove: RED_CONCRETE
+      back: ARROW

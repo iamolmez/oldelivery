@@ -1,0 +1,18 @@
+name: OlDelivery
+version: 1.1.6
+main: com.oldelivery.OlDeliveryPlugin
+api-version: '1.21'
+authors: [OlPlugins]
+description: Gercek saatli, iki dilli teslimat etkinlikleri.
+softdepend: [Vault, PlaceholderAPI, Towny]
+libraries:
+  - org.xerial:sqlite-jdbc:3.53.1.0
+commands:
+  delivery:
+    description: Opens the delivery menu
+    usage: /delivery
+    aliases: [teslimat]
+permissions:
+  oldelivery.admin:
+    description: Delivery administration access
+    default: op

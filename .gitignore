@@ -1,0 +1,15 @@
+# gradle
+.gradle/
+build/
+run/
+
+# ajan/arac verileri
+.agents/
+.codex/
+.freebuff/
+
+# gecici
+*.log
+.DS_Store
+Thumbs.db
+nul

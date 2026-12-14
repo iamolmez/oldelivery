@@ -11,7 +11,7 @@
 <p align="center">
   <img alt="Paper" src="https://img.shields.io/badge/Paper-1.21--1.21.11-2C2F33?style=flat-square">
   <img alt="Java" src="https://img.shields.io/badge/Java-21-E76F00?style=flat-square">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.616A36A?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.6-16A36A?style=flat-square">
   <img alt="Languages" src="https://img.shields.io/badge/languages-TR%20%7C%20EN-F4B942?style=flat-square">
 </p>
 
@@ -23,10 +23,15 @@ OlDelivery turns resource collection into scheduled server events. Create person
 - Real-world scheduling with configurable timezone and weekdays
 - Category-based in-game task editor
 - Automatic Turkish and English client-language detection
-- Localized commands, menus, messages, and TAB suggestions
+- Localized commands, menus, messages, and TAB suggestions, with independent `AUTO`, `TR`, or `EN` command-language selection
 - Mayor-approved Town contracts with per-Town progress
 - Item, XP, command, random-item, and optional Vault money rewards
 - Contribution bonuses, weekly streaks, emergency events, and leaderboards
+- Weighted delivery categories with weekly or monthly automatic selection
+- A future-month assignment calendar for exact deliveries or categories
+- Live competition, category, and calendar PlaceholderAPI values
+- Separate DeluxeMenus-style visual YAML files for every GUI under `plugins/OlDelivery/gui/menus/`, with bilingual names/lore and protected OlDelivery actions
+- Per-requirement contribution points with daily, weekly, and monthly reward targets
 - Login and Town-member notifications
 - Optional Towny, Vault, and PlaceholderAPI integrations
 - SQLite persistence, automatic backups, legacy migration, and reward protection
@@ -87,6 +92,10 @@ The task editor is separated into clear categories:
 
 Administrators can configure task type, localized names and descriptions, icons, requested materials, exact custom items, start times, duration, active weekdays, dynamic targets, rewards, templates, and test mode without manually editing configuration files.
 
+The player menu displays every active delivery once using its configured delivery icon and localized delivery name. Clicking the icon opens that delivery's requirement screen; players can inspect every requested item and click each one to deliver matching inventory items.
+
+New tasks may be created with an empty hand. Open the Requirements category and drag multiple items from the player inventory into the manager. Left-click a requirement to change its amount, right-click to change points per item, or press Q over it to remove it.
+
 ## Item requirements
 
 Tasks can request normal materials or exact custom items. Exact requirements can preserve:
@@ -97,6 +106,10 @@ Tasks can request normal materials or exact custom items. Exact requirements can
 - Other item metadata used for similarity checks
 
 The required amount may be fixed or dynamically scaled according to online player count or Town population.
+
+The Schedule category contains period presets for daily, weekly, monthly, custom, and unlimited tasks. **Season Management** controls season numbering, duration, automatic renewal, and manual season completion. **Competition Management** separately controls unlimited collection, the delivery leaderboard, and placement rewards.
+
+A delivery can also run as an unlimited-item competition. Players may deliver the configured materials throughout the entire season without completing the task early. Its contribution leaderboard is isolated from every other delivery. Administrators can configure any number of console reward commands for first, second, and third place; supported placeholders are `%player%`, `%rank%`, `%points%`, and `%delivery%`.
 
 ## Rewards
 
@@ -111,6 +124,7 @@ Each task can use any combination of:
 - Weekly streak bonuses
 - Town bank rewards
 - First-completion Town bonuses
+- Delivery-specific season placement rewards
 
 Persistent one-time reward identifiers prevent the same reward from being claimed repeatedly for one task cycle. Inventory overflow is safely dropped at the player's location.
 
@@ -177,7 +191,7 @@ When a mayor accepts a Town contract, the notification is sent only to online pl
 
 ## PlaceholderAPI
 
-The following placeholders are registered when PlaceholderAPI integration is enabled:
+PlaceholderAPI includes global player values plus live delivery, season, competition ranking, category, and monthly calendar values. Common placeholders include:
 
 ```text
 %oldelivery_contribution%
@@ -186,6 +200,17 @@ The following placeholders are registered when PlaceholderAPI integration is ena
 %oldelivery_active_id%
 %oldelivery_remaining_minutes%
 %oldelivery_progress_percent%
+%oldelivery_active_remaining%
+%oldelivery_competition_<id>_player_points%
+%oldelivery_competition_<id>_player_rank%
+%oldelivery_competition_<id>_top_1_name%
+%oldelivery_category_<id>_last_selected%
+%oldelivery_category_<id>_eligible_count%
+%oldelivery_category_<id>_repeat_protection%
+%oldelivery_category_<id>_chance_<delivery>%
+%oldelivery_calendar_today_id%
+%oldelivery_calendar_today_conflict%
+%oldelivery_calendar_next_date%
 ```
 
 ## Requirements
@@ -194,7 +219,7 @@ The following placeholders are registered when PlaceholderAPI integration is ena
 |---|---|
 | Server | Paper 1.21–1.21.11 |
 | Java | 21 |
-| OlDelivery | 1.0.0 |
+| OlDelivery | 1.1.6 |
 
 No plugin dependency is required for the core delivery system.
 
@@ -206,7 +231,7 @@ Optional integrations:
 
 ## Installation
 
-1. Download or build `OlDelivery-1.0.0.jar`.
+1. Download or build `OlDelivery-1.1.6.jar`.
 2. Place the JAR in the server's `plugins` directory.
 3. Start or restart the Paper server using Java 21.
 4. Open `/delivery admin` or `/teslimat yonetim`.
@@ -267,7 +292,7 @@ The project includes the Gradle Wrapper, so a separate Gradle installation is no
 The compiled plugin is created at:
 
 ```text
-build/libs/OlDelivery-1.0.0.jar
+build/libs/OlDelivery-1.1.6.jar
 ```
 
 ## Gallery

@@ -1,0 +1,109 @@
+config-version: 7
+timezone: Europe/Istanbul
+scheduler:
+  catch-up-minutes: 30
+  error-log-cooldown-seconds: 60
+backup:
+  enabled: true
+  interval-hours: 6
+  keep-count: 10
+default-language: en
+language-mode: client
+command-language: AUTO
+announce-before-minutes: [10, 5, 1]
+features:
+  bossbar: true
+  leaderboards: true
+  history: true
+  player-history: true
+  random-rewards: true
+  contribution-rewards: true
+  weekly-streaks: true
+  emergency-deliveries: true
+  vault-economy: true
+  placeholderapi: true
+  towny-deliveries: true
+  sounds-particles: true
+  actionbar: true
+  join-notifications: true
+  town-contract-notifications: true
+feedback:
+  delivery-sound: ENTITY_ITEM_PICKUP
+  completion-sound: UI_TOAST_CHALLENGE_COMPLETE
+  delivery-particle: HAPPY_VILLAGER
+  completion-particle: FIREWORK
+emergency:
+  chance-per-minute: 0.02
+  duration-minutes: 15
+weekly-streak:
+  bonus-xp-per-step: 25
+contribution-rewards:
+  bonus-xp-multiplier: 1.0
+contribution-period-rewards:
+  daily:
+    enabled: true
+    threshold: 100
+    commands: []
+  weekly:
+    enabled: true
+    threshold: 500
+    commands: []
+  monthly:
+    enabled: true
+    threshold: 2000
+    commands: []
+towny:
+  bank-reward: 1000.0
+  level-xp-per-completion: 100
+  xp-per-level: 500
+  competition-bonus: 500.0
+  mayor-only-contracts: true
+npc:
+  name: "&6Teslimat Gorevlisi"
+  profession: NONE # NONE (issiz), LIBRARIAN, CLERIC, FARMER, ARMORER, ...
+  show-name: true
+  adult: true
+  silent: true
+  collidable: false
+  gravity: true
+  glowing: false
+  remove-on-disable: true
+  look-at-players: true
+  look-radius: 8
+  world: ""
+  x: 0.0
+  y: 0.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+categories: {}
+monthly-calendar:
+  assignments: {}
+deliveries:
+  daily_food:
+    enabled: true
+    type: SHARED
+    times: ["18:00"]
+    duration-minutes: 60
+    period: DAILY
+    season:
+      enabled: false
+      auto-renew: true
+    competition:
+      enabled: false
+      rank-rewards:
+        1:
+          commands: []
+        2:
+          commands: []
+        3:
+          commands: []
+    requirements:
+      BREAD: 32
+      CARROT: 64
+    rewards:
+      commands:
+        - "give %player% diamond 2"
+      items: []
+      experience: 100
+      money: 0.0

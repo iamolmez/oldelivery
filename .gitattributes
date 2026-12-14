@@ -1,0 +1,58 @@
+# Depoda her sey LF olarak saklanir, calisma dizininde OS'e gore donusturulur.
+# Windows: core.autocrlf=true  |  macOS: core.autocrlf=input
+* text=auto
+
+# Scriptler her platformda LF kalsin (mac'te calisacak dosyalar)
+*.sh        text eol=lf
+*.bash      text eol=lf
+*.mjs       text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+Dockerfile  text eol=lf
+Makefile    text eol=lf
+
+# Windows-only araclar CRLF ister
+*.ps1       text eol=crlf
+*.psm1      text eol=crlf
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+*.awl       text eol=crlf
+*.scl       text eol=crlf
+
+# Binary - asla donusturme
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.webp      binary
+*.avif      binary
+*.psd       binary
+*.ai        binary
+*.blend     binary
+*.stl       binary
+*.step      binary
+*.stp       binary
+*.dwg       binary
+*.glb       binary
+*.gltf      binary
+*.rbxl      binary
+*.rbxlx     binary
+*.rbxm      binary
+*.zip       binary
+*.7z        binary
+*.rar       binary
+*.jar       binary
+*.class     binary
+*.exe       binary
+*.dll       binary
+*.bin       binary
+*.pdf       binary
+*.mp4       binary
+*.mov       binary
+*.wav       binary
+*.mp3       binary
+*.apk       binary
+*.ttf       binary
+*.woff       binary
+*.woff2      binary
